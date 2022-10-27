@@ -8,6 +8,6 @@
 
 [Transaction Propagation and Isolation in Spring @Transactional](https://www.baeldung.com/spring-transactional-propagation-isolation)
 
-1. Οnly public methods should be annotated with @Transactional
-2 If you call a method with a @Transactional annotation from a method with @Transactional belonging to the same Spring Bean, then the called methods transactional behavior will not have any impact on the transaction. But if you call a method with a transaction definition from another method with a transaction definition, and they belong to different Spring Beans, then the code in the called method will follow its own transaction definitions.
+1. Οnly public methods should be annotated with @Transactional <br>
+2 If you call a method with a @Transactional annotation from a method with @Transactional belonging to the same Spring Bean, then the called methods transactional behavior will not have any impact on the transaction. But if you call a method with a transaction definition from another method with a transaction definition, and they belong to different Spring Beans, then the code in the called method will follow its own transaction definitions. <br>
 3.Any self-invocation calls will not start any transaction even if the method has the @Transactional annotation. This means that only external method calls that come in through the proxy will be intercepted.
