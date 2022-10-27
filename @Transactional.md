@@ -1,0 +1,1 @@
+[What happens if one @Transactional annotated method is calling another @Transactional annotated method on the same object instance?](https://stackoverflow.com/questions/29230337/what-happens-if-one-transactional-annotated-method-is-calling-another-transact)
