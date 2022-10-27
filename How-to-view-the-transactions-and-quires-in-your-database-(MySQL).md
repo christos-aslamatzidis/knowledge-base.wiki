@@ -6,4 +6,5 @@
  order by event_time desc;
  
  SET GLOBAL general_log = 'OFF';
- truncate mysql.general_log`
+ truncate mysql.general_log
+`
