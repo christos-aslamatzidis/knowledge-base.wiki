@@ -1,4 +1,4 @@
-SET GLOBAL log_output = 'TABLE';
+SET GLOBAL log_output = 'TABLE'; <br>
 SET GLOBAL general_log = 'ON';
 
 select event_time,user_host,thread_id,server_id,command_type,convert(argument USING utf8)
