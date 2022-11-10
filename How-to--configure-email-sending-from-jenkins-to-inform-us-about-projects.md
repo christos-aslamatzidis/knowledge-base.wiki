@@ -1,0 +1,1 @@
+[post equivalent in scripted pipeline?](https://stackoverflow.com/questions/48989238/post-equivalent-in-scripted-pipeline)
