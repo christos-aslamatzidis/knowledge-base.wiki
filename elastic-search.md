@@ -7,3 +7,5 @@
 [Creating Logstash Pipeline](https://www.elastic.co/guide/en/logstash/current/configuration.html)
 
 [Ingest data from a relational database into Elasticsearch Service](https://www.elastic.co/guide/en/cloud/current/ec-getting-started-search-use-cases-db-logstash.html)
+
+[REST Api](https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html)
